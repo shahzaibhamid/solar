@@ -7,7 +7,182 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Sunrise Solar</h1>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">
+        <span class="logo-sunrise">Sunrise</span>
+        <span class="logo-solar">Solar</span>
+      </a>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Open menu"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li><a href="#" class="nav-link lang-link">Urdu</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Cut your electricity bill with solar</h1>
+          <p class="hero-subtitle">
+            Serving Lahore for 6 years with 300+ home and business solar installations.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn btn-primary">Get a free quote</a>
+            <a
+              href="https://wa.me/923000000000"
+              class="btn btn-secondary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Chat on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" aria-labelledby="services-heading">
+      <div class="section-inner">
+        <h2 id="services-heading" class="section-title">Our Services</h2>
+        <div class="cards-grid">
+          <article class="service-card">
+            <h3 class="card-title">Home solar</h3>
+            <p class="card-text">
+              Reliable 3–15 kW rooftop systems sized to lower your monthly home electricity bill.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="card-title">Commercial solar</h3>
+            <p class="card-text">
+              High-output solar systems built for shops, offices, and small businesses across Lahore.
+            </p>
+          </article>
+
+          <article class="service-card">
+            <h3 class="card-title">Net metering</h3>
+            <p class="card-text">
+              Send extra daytime solar power back to the grid to offset your electricity bills.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section why-section" aria-labelledby="why-heading">
+      <div class="section-inner">
+        <h2 id="why-heading" class="section-title">Why choose us</h2>
+        <ul class="why-list">
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">&#10003;</span>
+            <div>
+              <h3 class="why-title">Free site survey</h3>
+              <p class="why-text">We inspect your roof and electricity bill in Lahore at no cost.</p>
+            </div>
+          </li>
+
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">&#10003;</span>
+            <div>
+              <h3 class="why-title">Certified engineers</h3>
+              <p class="why-text">Every system is installed safely and neatly by our trained team.</p>
+            </div>
+          </li>
+
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">&#10003;</span>
+            <div>
+              <h3 class="why-title">Net metering paperwork</h3>
+              <p class="why-text">We handle the full application and approval process from start to finish.</p>
+            </div>
+          </li>
+
+          <li class="why-item">
+            <span class="why-icon" aria-hidden="true">&#10003;</span>
+            <div>
+              <h3 class="why-title">After-sales service</h3>
+              <p class="why-text">Fast local support, checkups, and maintenance whenever you need help.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-sunrise">Sunrise</span>
+        <span class="footer-logo-solar">Solar</span>
+      </div>
+
+      <dl class="footer-grid">
+        <div class="footer-item">
+          <dt class="footer-label">Address</dt>
+          <dd class="footer-value">Lahore, Pakistan</dd>
+        </div>
+
+        <div class="footer-item">
+          <dt class="footer-label">Phone</dt>
+          <dd class="footer-value">
+            <a href="tel:+923000000000" class="footer-link" dir="ltr">+92 300 0000000</a>
+          </dd>
+        </div>
+
+        <div class="footer-item">
+          <dt class="footer-label">Email</dt>
+          <dd class="footer-value">
+            <a href="mailto:info@sunrisesolar.pk" class="footer-link" dir="ltr">info@sunrisesolar.pk</a>
+          </dd>
+        </div>
+
+        <div class="footer-item">
+          <dt class="footer-label">Working hours</dt>
+          <dd class="footer-value">Monday to Saturday, 10 am to 7 pm</dd>
+        </div>
+      </dl>
+
+      <p class="footer-copy">&copy; 2026 Sunrise Solar. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a
+    href="https://wa.me/923000000000?text=Hi%2C%20I%20want%20a%20solar%20quote"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg
+      class="whatsapp-icon"
+      viewBox="0 0 24 24"
+      width="28"
+      height="28"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.83-.11-.42-.13-.97-.31-1.66-.61-2.92-1.26-4.82-4.2-4.97-4.39-.15-.2-1.19-1.58-1.19-3.01 0-1.43.75-2.13 1.02-2.42.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.6.17.29.76 1.26 1.64 2.04 1.13 1 2.08 1.31 2.37 1.46.29.15.46.12.63-.07.17-.2.74-.86.94-1.16.2-.29.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.71-.17 1.39z" />
+    </svg>
+  </a>
+
   <script src="js/main.js"></script>
 </body>
 </html>
