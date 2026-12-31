@@ -1,0 +1,6 @@
+/* Sunrise Solar — Mobile-first styles (LTR & RTL) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
